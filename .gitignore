@@ -1,0 +1,9 @@
+# Token y datos locales: nunca se suben al repositorio
+.streamlit/secrets.toml
+token.txt
+respuesta.json
+*.csv
+
+# Entornos y cachés de Python
+venv/
+__pycache__/
